@@ -1,0 +1,15 @@
+<svg viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg" width="272" height="92">
+  <defs>
+    <style>
+      .google-letter { font-family: 'Roboto', sans-serif; font-size: 80px; font-weight: 400; }
+    </style>
+  </defs>
+  
+  <!-- Google Logo Colorful Text -->
+  <text x="0" y="75" class="google-letter" fill="#4285F4">G</text>
+  <text x="60" y="75" class="google-letter" fill="#EA4335">o</text>
+  <text x="110" y="75" class="google-letter" fill="#FBBC04">o</text>
+  <text x="160" y="75" class="google-letter" fill="#4285F4">g</text>
+  <text x="205" y="75" class="google-letter" fill="#34A853">l</text>
+  <text x="235" y="75" class="google-letter" fill="#EA4335">e</text>
+</svg>
